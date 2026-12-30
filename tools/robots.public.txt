@@ -1,0 +1,9 @@
+# Publish as /robots.txt on the approved public domain.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: *
+Allow: /
+
+# Add the absolute sitemap URL once it is live on the public domain.
+# Sitemap: https://example.com/sitemap.xml

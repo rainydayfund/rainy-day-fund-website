@@ -1,0 +1,3 @@
+# Private band review.
+User-agent: *
+Disallow: /
